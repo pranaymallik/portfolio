@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranay Mallik | Portfolio</title>
+  <meta
+    name="description"
+    content="Sample portfolio website for Pranay Mallik with an animated hero section, projects, skills, and contact information."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-glow background-glow-left"></div>
+  <div class="background-glow background-glow-right"></div>
+  <div id="particles" class="particles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home">Pranay Mallik</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span id="typing-text"></span><span class="cursor" aria-hidden="true"></span>
+        </h1>
+        <h2 class="hero-subtitle">Software Developer</h2>
+
+        <div class="hero-actions">
+          <a class="social-link" href="https://www.linkedin.com/in/pranaymallik/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.98 3.5a2.49 2.49 0 1 0 0 4.98 2.49 2.49 0 0 0 0-4.98ZM3 9h3.96v12H3V9Zm7.23 0H14v1.64h.05c.52-.98 1.8-2.01 3.71-2.01 3.97 0 4.7 2.61 4.7 6V21H18.5v-5.68c0-1.35-.02-3.09-1.88-3.09-1.89 0-2.18 1.47-2.18 2.99V21h-3.96V9Z"/>
+            </svg>
+          </a>
+          <a class="social-link" href="https://github.com/pranaymallik" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.27-5.23-5.67 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.74 0c2.19-1.48 3.15-1.17 3.15-1.17.62 1.59.23 2.76.11 3.05.73.8 1.18 1.82 1.18 3.07 0 4.41-2.68 5.38-5.24 5.66.41.36.78 1.08.78 2.19 0 1.58-.01 2.85-.01 3.24 0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+            </svg>
+          </a>
+          <a class="social-link" href="mailto:pranaymallik@berkeley.edu" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 6.75A2.75 2.75 0 0 1 5.75 4h12.5A2.75 2.75 0 0 1 21 6.75v10.5A2.75 2.75 0 0 1 18.25 20H5.75A2.75 2.75 0 0 1 3 17.25V6.75Zm2.17-.25L12 11.27 18.83 6.5H5.17Zm13.33 2.12-6.07 4.24a.75.75 0 0 1-.86 0L5.5 8.62v8.63c0 .41.34.75.75.75h11.5c.41 0 .75-.34.75-.75V8.62Z"/>
+            </svg>
+          </a>
+          <a class="resume-button" href="#contact">Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <h2 class="about-heading">About Me</h2>
+      <div class="about-card reveal reveal-left">
+        <div class="about-photo-frame">
+          <img class="about-photo" src="IMG_2962_2.jpg" alt="Pranay Mallik portrait">
+        </div>
+        <div class="about-copy">
+          <p>
+            I'm a recent grad of UC Berkeley computer science, and a software engineer
+            at Amazon Web Services. I'm interested in sports markets, trading, and
+            software engineering. In my free time I follow football, play golf and
+            pool.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="content-section">
+      <h2 class="about-heading">Education</h2>
+      <div class="education-card reveal reveal-right">
+        <div class="education-logo-wrap">
+          <img
+            class="education-logo"
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Seal%20of%20University%20of%20California%2C%20Berkeley.svg"
+            alt="UC Berkeley seal"
+          >
+        </div>
+        <div class="education-copy">
+          <h3>University of California, Berkeley</h3>
+          <p class="education-degree">Bachelor of Science in Computer Science</p>
+          <p class="education-meta">June 2023 - May 2026</p>
+          <p class="education-gpa">GPA: 3.7</p>
+
+          <div class="education-coursework">
+            <p class="education-coursework-title">Relevant Coursework:</p>
+            <ul class="coursework-list">
+              <li>Structure and Interpretation of Computer Programs</li>
+              <li>Data Structures and Algorithms</li>
+              <li>Introduction to Probability and Statistics</li>
+              <li>Linear Algebra and Differential Equations</li>
+              <li>Principles and Techniques of Data Science</li>
+              <li>Discrete Mathematics and Probability Theory</li>
+              <li>Introduction to Robotics</li>
+              <li>Introduction to Artificial Intelligence</li>
+              <li>Economic Models</li>
+              <li>Computer Architecture</li>
+              <li>Introduction to User Interface and Design</li>
+              <li>Computer Security</li>
+              <li>Financial Accounting</li>
+              <li>Introduction to Finance</li>
+              <li>Personal Finance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="content-section">
+      <h2 class="about-heading">Experience</h2>
+      <div class="experience-board reveal reveal-left">
+        <span class="experience-axis experience-axis-top" aria-hidden="true"></span>
+        <article class="experience-row">
+          <div class="experience-logo-slot">
+            <img class="experience-logo" src="amazon.webp" alt="Amazon logo">
+          </div>
+          <div class="experience-row-main">
+            <p class="experience-row-role">Software Development Engineer</p>
+            <p class="experience-row-company">Amazon</p>
+            <p class="experience-row-detail">AWS EC2/TimeSync</p>
+          </div>
+          <p class="experience-row-meta">June 2026 - Present • Arlington, VA</p>
+        </article>
+
+        <article class="experience-row">
+          <div class="experience-logo-slot">
+            <img class="experience-logo" src="aws.png" alt="Amazon Web Services logo">
+          </div>
+          <div class="experience-row-main">
+            <p class="experience-row-role">Software Development Engineer Intern</p>
+            <p class="experience-row-company">Amazon Web Services</p>
+            <p class="experience-row-detail">AWS EC2/Nitro</p>
+          </div>
+          <p class="experience-row-meta">May 2025 - August 2025 • Arlington, VA</p>
+        </article>
+
+        <article class="experience-row">
+          <div class="experience-logo-slot">
+            <img class="experience-logo" src="intuit.avif" alt="Intuit logo">
+          </div>
+          <div class="experience-row-main">
+            <p class="experience-row-role">Software Engineer Intern</p>
+            <p class="experience-row-company">Intuit</p>
+            <p class="experience-row-detail">Identity-360</p>
+          </div>
+          <p class="experience-row-meta">May 2024 - August 2024 • Mountain View, CA</p>
+        </article>
+
+        <article class="experience-row">
+          <div class="experience-logo-slot">
+            <img class="experience-logo" src="eecs.jpeg" alt="UC Berkeley EECS logo">
+          </div>
+          <div class="experience-row-main">
+            <p class="experience-row-role">Academic Intern</p>
+            <p class="experience-row-company">UC Berkeley EECS</p>
+            <p class="experience-row-detail">CS61A</p>
+          </div>
+          <p class="experience-row-meta">August 2023 - December 2023 • Berkeley, CA</p>
+        </article>
+
+        <article class="experience-row">
+          <div class="experience-logo-slot">
+            <img class="experience-logo" src="kloudfuse.jpeg" alt="Kloudfuse logo">
+          </div>
+          <div class="experience-row-main">
+            <p class="experience-row-role">Summer Software Engineer Intern</p>
+            <p class="experience-row-company">Kloudfuse</p>
+            <p class="experience-row-detail">Webscraping &amp; Cloud Monitoring</p>
+          </div>
+          <p class="experience-row-meta">June 2021 - August 2021 • Cupertino, CA</p>
+        </article>
+        <span class="experience-axis experience-axis-bottom" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section">
+      <h2 class="about-heading">Projects</h2>
+      <div class="project-board">
+        <div class="project-grid">
+          <article class="project-card">
+            <h4>Portfolio Website</h4>
+            <p>
+              Portfolio website of resume using html, javascript, css.
+            </p>
+          </article>
+          <article class="project-card">
+            <h4>Airbnb Price Tool</h4>
+            <p>
+              Webscraped and API data collection and linear regression modeling.
+            </p>
+          </article>
+          <article class="project-card">
+            <h4>FastF1</h4>
+            <p>
+              Using FastF1 API and machine learning modeling to predict formula one race
+              winners, and place EV bets on prediction markets.
+            </p>
+          </article>
+          <article class="project-card">
+            <h4>ArbBot (in development)</h4>
+            <p>
+              A prediction market-tracking program that surfaces real time odds to find
+              arbitrage oppurtunities and executes them accordingly.
+            </p>
+          </article>
+          <article class="project-card">
+            <h4>DSA Visualizer</h4>
+            <p>
+              An interactive website to visualize how different data structures and
+              algorithms operate.
+            </p>
+          </article>
+          <article class="project-card">
+            <h4>Scheme Interpreter</h4>
+            <p>
+              An interpreter for the Scm language built for Berkeley's CS61A class.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section contact-section">
+      <div class="section-heading">
+        <p class="section-label">Contact</p>
+        <h3>Let&apos;s build something great together.</h3>
+      </div>
+      <p class="contact-copy">
+        Looking for internships, freelance work, or a developer for your next product?
+        Reach out and let&apos;s connect.
+      </p>
+      <a class="contact-button" href="mailto:pranaymallik@berkeley.edu">Email Pranay</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
